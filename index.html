@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Проверка окончаний</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Проверка окончаний</h1>
+        <p class="subtitle">Введите пропущенные окончания прямо в тексте</p>
+        
+        <div id="textContainer" class="text-container">
+        </div>
+        
+        <div class="buttons">
+            <button id="checkBtn" class="btn">Проверить</button>
+        </div>
+        
+        <div id="results" class="results">
+            <h2>Результаты</h2>
+            <div class="stats">
+                <div>Правильных: <span id="correctCount">0</span> из <span id="totalCount">14</span></div>
+                <div>Оценка: <span id="grade">-</span></div>
+            </div>
+            <div id="correctText" class="correct-text"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
